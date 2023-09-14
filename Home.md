@@ -22,16 +22,16 @@ _**THE BERBER TRIBE - The Entrepreneurs**_
 The Berber tribe aims to educate and train potential founders, traders, and investors on developing business ideas and initiatives that will enable self-sufficiency, productivity, and profitability within PRIDE and in Africa. 
 
 _**THE NOK TRIBE - The Creatives**_  
-What is an ecosystem without some design and art? The Nok tribe adds this element of color to the Crunchie Pride with design, art and music. Here, crunchers learn about web design, NFTs, digital design/art and how to utilize them within the web3 space. 
+What is an ecosystem without some flair? The Nok tribe adds this element of style and originality to the Crunchie Pride with design, art and music. Here, crunchers learn about web design, NFTs, digital design/art and how to utilize them within the web3 space. 
 
 _**THE NAMA TRIBE - The Fempire**_
 The Nama tribe is an all-women tribe; it provides web3 mentorship programs and education to them intending to build successful, powerful and creative female bosses to bring cutting-edge web3 ideas and solutions to the Crunchie Pride and Africa.
 
 _**THE SAN TRIBE - The Experts**_
-The San tribe is a mix of experts from other tribes; here, you find existing users and builders in the web3 space. These crunchers are knowledgeable in their various fields, and their purpose is to provide web3 education and mentorship to the Crunchie Pride and Africa.
+The San tribe consists of a mix of experts from other tribes; here, you find existing users and builders in the web3 space. These crunchers are knowledgeable in their various fields, and their role in the DAO is to provide web3 education and mentorship to the Crunchie Pride and Africa.
  
 _**MEZA DE PANTHERA LEO (THE TRIBAL COUNCIL)**_ 
-This is a founding table of the Crunchie Pride; it consists of founding members, chiefs, advisors and partners of the Crunchie DAO. They are referred to as “Elders”; they support the DAO and ensure it reaches its fullest potential. 
+This is a founding table of the Crunchie Pride; it consists of founding members, chiefs, advisors and partners of the Crunchie DAO. They are referred to as “Elders”; they support the DAO and ensure it achieves success. 
 
 
 #### MEMBER BENEFITS OF THE TRIBES
