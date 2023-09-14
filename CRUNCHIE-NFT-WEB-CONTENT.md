@@ -116,6 +116,69 @@ Benefits include;
 
 ##### ROAD MAP
 
+* 150 NFTs would be withheld for team, promotional purposes, history discussion, Advisors and partnerships.   
+
+* 10% Sale of 72 Meza De Pantera Leo 
+
+Dawn of The Crunchie DAO Prologue 
+
+Airdrop of 10 promotional Cruncher NFTs
+
+Mint of 2000 OG Crunchers
+
+Introduction of Cruncher Tribes
+
+
+* 20% Release/sale of Crunchers 
+
+Dawn of The Crunchie DAO Episodes 1, 2, 3. 
+
+First 5 History-related crunchers from the Den 
+
+* 40% release/sale of Crunchers 
+
+Dawn of The Crunchie DAO Episode 4, 5, 6.
+
+Second airdrop of 25 promotional Cruncher NFTs 
+
+* 60% Release/sale  
+
+Dawn of The Crunchie DAO Episode 7, 8, 9.
+
+Release courses and partner with facilitators 
+
+Release of the last five history-related cruncher NFTs  
+
+* 80% Release/sale 
+
+Dawn of The Crunchie DAO Episode 10,11,12.
+
+Third airdrop of 15 promotional cruncher NFTs 
+
+* 100% Release/sale
+
+Final Episodes of Dawn of the Crunchie Dao
+
+Creating of Crunchie DAO Pool in Crunch Dapp Vault
+
+**Launch of Phase 2**
+
+* Earn Native Crunch Tokens from Crunchie DAO pool created in Crunch Dapp Vault. 
+
+* Crunchie DAO academy launch
+
+* Training of cruncher begins 
+
+* Release of Crunchie marketplace 
+
+* Launch of Phase 3
+
+* NFT lending & Staking 
+
+* Minting of rookie Cruncher NFTs. 
+
+
+
 ###### CRUNCHIE NFT LAUNCH DATE 
 
 
