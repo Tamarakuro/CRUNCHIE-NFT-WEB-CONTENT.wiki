@@ -1,4 +1,4 @@
-# THE CRTNCHIE TRIBES REVEALED #
+# THE CRUNCHIE TRIBES REVEALED #
 
 THE OROMO TRIBE - The Developers   
 This tribe is created for talented, tech-savvy Crunchers to offer them extensive web3 science and technology knowledge to enable them to be developers of innovative solutions within the PRIDE and ecosystem. 
