@@ -1,3 +1,7 @@
+## THE CRUNCHIE PRIDE 
+
+The CRUNCHIE PRIDE is a collection of 2,222 NFTs called "Crunchers," depicted as lions/lionesses. The PRIDE comprises five tribes and a tribal council known as the “Meza De Panthera Leo.” It represents African society, and the five tribes are formed from historic African cultures, sharing similar attributes with them. It serves as a learning institution for talented Africans, aka "Crunchers," looking to become experts in Web3.
+
 ### THE UNVEILING OF THE TRIBES 
 
 _**THE OROMO TRIBE - The Developers**_   
