@@ -1,5 +1,5 @@
 # THE CRUNCHIE TRIBES REVEALED #
-[![](https://raw.githubusercontent.com/Tamarakuro/CRUNCHIE-NFT-WEB-CONTENT/34a9384c99e34243eae68e8e3465e830f66fe7f3/2023-09-14%2011.56.48.jpg)]
+![](https://raw.githubusercontent.com/Tamarakuro/CRUNCHIE-NFT-WEB-CONTENT/34a9384c99e34243eae68e8e3465e830f66fe7f3/2023-09-14%2011.56.48.jpg)
 
 THE OROMO TRIBE - The Developers   
 This tribe is created for talented, tech-savvy Crunchers to offer them extensive web3 science and technology knowledge to enable them to be developers of innovative solutions within the PRIDE and ecosystem. 
